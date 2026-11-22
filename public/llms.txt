@@ -1,14 +1,14 @@
-# Driss WZ
+# Driss Watremez
 
-> Portfolio de Driss WZ, profil operationnel entre automatisation, produit, IA et execution terrain.
+> Portfolio de Driss Watremez, business developer et créateur de produits numériques.
 
-drisswz.fr presente profil, portfolio, parcours et projets de Driss WZ.
+Driss Watremez travaille sur le développement commercial, la conception de produits et l’automatisation. Il est associé chez Altura (https://altura.ma/).
 
 ## Pages principales
 
 - Accueil: https://drisswz.fr/
-- CV: https://drisswz.fr/cv
-- Portfolio: https://drisswz.fr/portfolio
+- CV: https://drisswz.fr/cv/
+- Portfolio: https://drisswz.fr/portfolio/
 
 ## Indexation
 
