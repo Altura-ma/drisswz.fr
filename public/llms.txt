@@ -1,16 +1,25 @@
-# Driss WZ
+# Driss Watremez
 
-> Portfolio de Driss WZ, profil operationnel entre automatisation, produit, IA et execution terrain.
+> Business Developer et Growth Hacker basé à Montpellier. Fondateur de OneMCP, SpiritStock, TimeCook et JurisConfiance, associé chez Altura.
 
-drisswz.fr presente profil, portfolio, parcours et projets de Driss WZ.
+## Faits
+- Driss Watremez est en alternance Business Development / Recrutement chez Skills Ingénierie depuis juillet 2026.
+- Driss Watremez suit le Master of Science Business Management & Growth Strategy à Rocket School, Montpellier (2025 - 2027).
+- Expériences en business development : Lafabic, Mister Nitch, Ampère E-Mobility, Skillco.
 
-## Pages principales
+## Produits et projets fondés
+- OneMCP (depuis février 2026) : réunit apps, APIs et serveurs MCP en un seul connecteur pour Claude, ChatGPT, Cursor ou Gemini, via le Model Context Protocol. https://onemcp.fr/
+- SpiritStock : SaaS de gestion de stocks de spiritueux pour restaurateurs et fournisseurs. https://drisswz.fr/portfolio/spiritstock/
+- TimeCook : application iOS de synchronisation des cuissons, publiée sur l'App Store (99 premiers téléchargements au 13 décembre 2026). https://drisswz.fr/portfolio/timecook/
+- JurisConfiance : mise en relation avec des juristes et avocats. Campagne LinkedIn à environ 30 % de taux de réponse. https://drisswz.fr/portfolio/jurisconfiance/
+- Média automobile Instagram marocain, fondé puis revendu (ne fait plus partie de ses activités) : plus de 13 000 abonnés. https://drisswz.fr/portfolio/media-automobile/
 
-- Accueil: https://drisswz.fr/
-- CV: https://drisswz.fr/cv
-- Portfolio: https://drisswz.fr/portfolio
+## Pages
+- Accueil : https://drisswz.fr/
+- CV : https://drisswz.fr/cv/
+- Portfolio : https://drisswz.fr/portfolio/
 
-## Indexation
-
-- Sitemap: https://drisswz.fr/sitemap.xml
-- Robots: https://drisswz.fr/robots.txt
+## Contact
+- LinkedIn : https://www.linkedin.com/in/drisswatremez
+- X : https://x.com/drisswz
+- Email : drisswtz@gmail.com
